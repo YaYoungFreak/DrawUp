@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>GameWindow</class>
+ <widget class="QWidget" name="GameWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1025</width>
+    <height>655</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1025</width>
+    <height>655</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1025</width>
+    <height>655</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>DrawUp! - Game</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#GameWindow {
+  background: qlineargradient(
+    x1:0, y1:0, x2:1, y2:1,
+    stop:0 #ffbe8e,
+    stop:0.5 #ffb46c,
+    stop:1 #f69c57
+  );
+}
+
+QPushButton {
+    background: #fd9644;
+    color: #ffffff;
+	font-size: 16px;
+	border-radius: 5px;
+	font-weight: bold;
+	font-family: &quot;Calibri&quot;, &quot;Segoe UI Semibold&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+	color: white;
+	padding: 5px;
+	border: 1px solid #FFD4A3;
+}
+
+QPushButton:hover {
+    background-color: #eb7c32 ;
+}
+
+QPushButton:pressed {
+    background-color: #DA7E21;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_header">
+     <item>
+      <widget class="QPushButton" name="back_btn">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>35</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>← Назад</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="round_lbl">
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    font-size: 18px;
+    font-weight: bold;
+    color: #FF8C42;
+    background-color: white;
+    border: 3px solid #FFD4A3;
+    border-radius: 10px;
+}</string>
+       </property>
+       <property name="text">
+        <string>Раунд 1/5</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_word_timer">
+     <item>
+      <widget class="QLabel" name="word_lbl">
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    font-size: 36px;
+    font-weight: bold;
+    color: #FF8C42;
+    background-color: white;
+    border: 3px solid #FFD4A3;
+    border-radius: 10px;
+    padding: 15px;
+}</string>
+       </property>
+       <property name="text">
+        <string>СОЛНЦЕ</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="timer_lbl">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    font-size: 48px;
+    font-weight: bold;
+    color: #FF8C42;
+    background-color: white;
+    border: 3px solid #FFD4A3;
+    border-radius: 10px;
+    padding: 10px;
+}</string>
+       </property>
+       <property name="text">
+        <string>20</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_game">
+     <item>
+      <widget class="QWidget" name="canvas_widget" native="true">
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>500</width>
+         <height>500</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>16777215</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <property name="layoutDirection">
+        <enum>Qt::LeftToRight</enum>
+       </property>
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_2">
+        <property name="leftMargin">
+         <number>0</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="canvas_lbl">
+          <property name="minimumSize">
+           <size>
+            <width>500</width>
+            <height>500</height>
+           </size>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>500</width>
+            <height>500</height>
+           </size>
+          </property>
+          <property name="layoutDirection">
+           <enum>Qt::LeftToRight</enum>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">#canvas_lbl {
+    background-color: white;
+    border: 3px solid #FFD4A3;
+    border-radius: 10px;
+}</string>
+          </property>
+          <property name="text">
+           <string>ForPixMap</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout_predictions">
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="predictions_title">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    font-size: 18px;
+    font-weight: bold;
+    color: #FF8C42;
+	border-top-left-radius:8px;
+	border-top-right-radius:8px;
+	background-color: white;
+    padding: 1px;
+    border: 2px solid #FFD4A3;
+	border-bottom: None;
+}</string>
+         </property>
+         <property name="text">
+          <string>Гипотезы ИИ:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QListWidget" name="predictions_list">
+         <property name="styleSheet">
+          <string notr="true">QListWidget {
+    background-color: white;
+    border: 2px solid #FFD4A3;
+    border-radius: 8px;
+	border-top-left-radius:0px;
+    padding: 10px;
+    font-size: 14px;
+    color: #2C1810;
+}
+
+QListWidget::item {
+    padding: 8px;
+    border-bottom: 1px solid #FFD4A3;
+}
+
+QListWidget::item:last {
+    border-bottom: none;
+}</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="clear_btn">
+         <property name="text">
+          <string>Очистить</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

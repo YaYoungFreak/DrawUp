@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>HistoryWindow</class>
+ <widget class="QWidget" name="HistoryWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>800</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>DrawUp! - History</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QPushButton {
+    background: #fd9644;
+    color: #ffffff;
+	font-size: 16px;
+	border-radius: 5px;
+	font-weight: bold;
+	font-family: &quot;Calibri&quot;, &quot;Segoe UI Semibold&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+	color: white;
+	padding: 5px;
+	border: 1px solid #FFD4A3;
+}
+
+QPushButton:hover {
+    background-color: #eb7c32 ;
+}
+
+QPushButton:pressed {
+    background-color: #DA7E21;
+}
+
+QTreeView { 
+	background: #fffef9;
+	border: 2px solid #ffd4a3;
+	border-radius: 10px;
+	padding: 8px;
+}
+
+QTreeView::item {
+	padding: 6px 10px;
+}
+
+QTreeView::item:selected {
+	background: #ffd4a3;
+}
+
+QTreeView::item:selected:!has-children {
+    color: black;
+    font-weight: bold;
+}
+
+QTreeView::item:selected:has-children {
+    color: #fd9644;
+}
+
+QWidget#HistoryWindow {
+  background: qlineargradient(
+    x1:0, y1:0, x2:1, y2:1,
+    stop:0 #ffbe8e,
+    stop:0.5 #ffb46c,
+    stop:1 #f69c57
+  );
+}
+
+QLabel#history_lbl {
+	font-family: &quot;Calibri&quot;, &quot;Segoe UI Semibold&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+	font-size: 16px;
+	font-weight: bold;
+	color: black;
+	background: rgba(255, 255, 255, 0);
+}
+
+
+QComboBox {
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 18px;
+    font-family: &quot;Segoe UI Semibold&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+    color: #fd9644;
+    font-weight: bold;
+}
+
+#history_tree {
+    background: #fff9f3;
+    border-radius: 14px;
+    font-size: 17px;
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    padding: 8px 16px;
+    color: #ff7800;
+    margin-top: 10px;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="leftMargin">
+    <number>10</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>10</number>
+   </property>
+   <property name="bottomMargin">
+    <number>10</number>
+   </property>
+   <item>
+    <layout class="QHBoxLayout" name="TopHLayout">
+     <property name="topMargin">
+      <number>5</number>
+     </property>
+     <property name="rightMargin">
+      <number>0</number>
+     </property>
+     <property name="bottomMargin">
+      <number>0</number>
+     </property>
+     <item>
+      <widget class="QPushButton" name="back_btn">
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>50</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>16777215</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <property name="baseSize">
+        <size>
+         <width>20</width>
+         <height>20</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <property name="text">
+        <string>Назад</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="history_lbl">
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <property name="text">
+        <string>История игр</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="TopHSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="ComboHLayout">
+     <item>
+      <spacer name="ComboHSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="expand_btn">
+       <property name="text">
+        <string>Expand all</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="collapse_btn">
+       <property name="text">
+        <string>Collapse all</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTreeView" name="history_tree">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>0</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="alternatingRowColors">
+      <bool>true</bool>
+     </property>
+     <property name="indentation">
+      <number>16</number>
+     </property>
+     <property name="uniformRowHeights">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

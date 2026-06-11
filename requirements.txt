@@ -1,0 +1,15 @@
+# DrawUp! - Game Application Requirements
+# GUI Framework
+PyQt6==6.7.1
+PyQt6-sip==13.6.0
+
+# UI Compiler
+PyQt6-tools==6.7.1.1
+
+# Network & HTTP
+requests==2.31.0
+
+# Optional: For enhanced features (uncomment if needed)
+# numpy==1.24.3
+# Pillow==10.0.0
+# torch==2.0.0  # For AI model (if using PyTorch)

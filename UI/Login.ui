@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LoginWindow</class>
+ <widget class="QWidget" name="LoginWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>450</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>450</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>DrawUp! - Login</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+    font-family: &quot;Calibri&quot;, &quot;Segoe UI Semibold&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+}
+
+#back_btn {
+    background: #fd9644;
+    color: #ffffff;
+	font-size: 16px;
+	border-radius: 5px;
+	font-weight: bold;
+	font-family: &quot;Calibri&quot;, &quot;Segoe UI Semibold&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+	color: white;
+	padding: 5px;
+	border: 1px solid #FFD4A3;
+}
+
+#back_btn:hover {
+    background-color: #eb7c32 ;
+}
+
+#back_btn:pressed {
+    background-color: #DA7E21;
+}
+
+/* Основной фон окна с градиентом */
+#LoginWindow {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #fba057,
+        stop:0.6 #ffb977,
+        stop:1 #ffdbb3
+    );
+}
+
+/* Контейнер формы логина */
+#loginContainer {
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Заголовок Login */
+#login_lbl {
+	color: rgb(52, 52, 52);
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 28px;
+    letter-spacing: 1px;
+	font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Ссылка Already have an account */
+#register_link {
+    margin-top: 16px;
+    font-size: 16px;
+    color: #ff9950;
+    text-align: center;
+	font-weight: 500;
+}
+
+/* Поля ввода */
+#username, #password {
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #fff9f2;
+    font-size: 16px;
+    min-height: 20px;
+    border: 1px solid #cccccc;
+}
+
+#username:focus, #password:focus {
+    background: #ffffff;
+    border: 1px solid #ffbe76;
+}
+
+/* Кнопка LOGIN */
+#login_btn {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:0,
+        stop:0 #fd9644,
+        stop:1 #ffbe76
+    );
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 0;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 10px;
+    min-height: 25px;
+}
+
+#login_btn:hover {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:0,
+        stop:0 #ffac60,
+        stop:1 #faa46b
+    );
+}
+
+#login_btn:pressed {
+    background: #fd9644;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>45</number>
+   </property>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_header">
+     <item>
+      <widget class="QPushButton" name="back_btn">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>35</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>100</width>
+         <height>35</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>← Назад</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <spacer name="verticalSpacerTop">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <property name="spacing">
+      <number>0</number>
+     </property>
+     <item>
+      <spacer name="horizontalSpacerLeft">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QWidget" name="loginContainer" native="true">
+       <property name="minimumSize">
+        <size>
+         <width>370</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>370</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <layout class="QVBoxLayout" name="containerLayout">
+        <property name="spacing">
+         <number>0</number>
+        </property>
+        <property name="leftMargin">
+         <number>36</number>
+        </property>
+        <property name="topMargin">
+         <number>40</number>
+        </property>
+        <property name="rightMargin">
+         <number>36</number>
+        </property>
+        <property name="bottomMargin">
+         <number>32</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="login_lbl">
+          <property name="text">
+           <string>Login</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="username">
+          <property name="placeholderText">
+           <string>Username</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="password">
+          <property name="echoMode">
+           <enum>QLineEdit::Password</enum>
+          </property>
+          <property name="dragEnabled">
+           <bool>false</bool>
+          </property>
+          <property name="placeholderText">
+           <string>Password</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="login_btn">
+          <property name="text">
+           <string>LOGIN</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="register_link">
+          <property name="font">
+           <font>
+            <family>Calibri,Segoe UI Semibold,Arial,Microsoft Sans Serif</family>
+            <pointsize>-1</pointsize>
+            <weight>62</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>&lt;a href=&quot;#&quot; style=&quot;text-decoration: none; color: #ff9950;&quot;&gt;Don't have an account? Register&lt;/a&gt;</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+          <property name="openExternalLinks">
+           <bool>false</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacerRight">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <spacer name="verticalSpacerBottom">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

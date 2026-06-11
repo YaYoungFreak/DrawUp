@@ -1,0 +1,92 @@
+apple
+backpack
+banana
+bathtub
+bed
+bicycle
+book
+boomerang
+bridge
+butterfly
+cake
+calculator
+campfire
+cannon
+carrot
+chair
+clock
+cloud
+compass
+computer
+cookie
+couch
+crown
+cup
+donut
+door
+dumbbell
+ear
+envelope
+eraser
+eye
+eyeglasses
+face
+fireplace
+flower
+fork
+frog
+frying pan
+grass
+guitar
+hamburger
+hammer
+hand
+hat
+helicopter
+hot dog
+hourglass
+house
+key
+laptop
+light bulb
+lightning
+lollipop
+moon
+mountain
+mug
+palm tree
+pants
+paper clip
+pear
+piano
+pizza
+pool
+radio
+rain
+rainbow
+remote control
+rollerskates
+scissors
+shorts
+shovel
+skateboard
+skull
+snowman
+sock
+spreadsheet
+star
+stop sign
+streetlight
+suitcase
+sun
+sword
+t-shirt
+table
+teapot
+telephone
+television
+tent
+toothbrush
+traffic light
+umbrella
+watermelon

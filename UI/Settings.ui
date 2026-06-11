@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Settings</class>
+ <widget class="QWidget" name="Settings">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>450</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>450</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>450</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>DrawUp! - Settings</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#Settings{
+  background: qlineargradient(
+    x1:0, y1:0, x2:1, y2:1,
+    stop:0 #ffbe8e,
+    stop:0.5 #ffb46c,
+    stop:1 #f69c57
+  );
+}
+
+QComboBox {
+    background-color: white;
+    border: 2px solid #FFD4A3;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 14px;
+    font-family: &quot;Segoe UI&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+}
+
+QSlider::groove:horizontal {
+    border: 2px solid #FFD4A3;
+    height: 12px;
+    background: white;
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: #FF8C42;
+    border: 2px solid #FFD4A3;
+    width: 18px;
+    margin: -5px 0;
+    border-radius: 9px;
+}
+
+QCheckBox {
+    color: #2C1810;
+    font-size: 14px;
+    font-family: &quot;Segoe UI&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+}
+
+QCheckBox::indicator {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #FFD4A3;
+    border-radius: 5px;
+    background: white;
+}
+
+QCheckBox::indicator:checked {
+    background: #FF8C42;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="settings_lbl">
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    padding: 10px;
+    font-family: &quot;Segoe UI&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+}</string>
+     </property>
+     <property name="text">
+      <string>Настройки</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QWidget" name="widget_settings" native="true">
+     <property name="styleSheet">
+      <string notr="true">#widget_settings {
+    background-color: white;
+    border: 3px solid #FFD4A3;
+    border-radius: 15px;
+}</string>
+     </property>
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QLabel" name="language_lbl">
+        <property name="styleSheet">
+         <string notr="true">QLabel {
+    font-weight: bold;
+    font-size: 16px;
+    font-family: &quot;Segoe UI&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+}</string>
+        </property>
+        <property name="text">
+         <string>Язык интерфейса:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="language_box">
+        <property name="minimumSize">
+         <size>
+          <width>200</width>
+          <height>30</height>
+         </size>
+        </property>
+        <item>
+         <property name="text">
+          <string>Русский</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>English</string>
+         </property>
+        </item>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>316</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_buttons">
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="cancel_btn">
+       <property name="minimumSize">
+        <size>
+         <width>120</width>
+         <height>51</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton{
+	background: rgb(255, 94, 45);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 0;
+    font-size: 18px;
+    font-weight: 600;
+    min-height: 25px;
+    font-family: &quot;Segoe UI&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+}
+
+QPushButton:hover{
+	background-color: rgb(203, 75, 35);
+}
+
+QPushButton:pressed{
+	background: #E64A19;
+}</string>
+       </property>
+       <property name="text">
+        <string>Отмена</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="save_btn">
+       <property name="minimumSize">
+        <size>
+         <width>120</width>
+         <height>51</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton{
+	background: rgb(0, 191, 86);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 0;
+    font-size: 18px;
+    font-weight: 600;
+    min-height: 25px;
+    font-family: &quot;Segoe UI&quot;, &quot;Arial&quot;, &quot;Microsoft Sans Serif&quot;;
+}
+
+QPushButton:hover{
+	background: rgb(0, 157, 70);
+}
+
+QPushButton:pressed{
+	background:  rgb(0, 199, 89);
+}</string>
+       </property>
+       <property name="text">
+        <string>Сохранить</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer_2">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
